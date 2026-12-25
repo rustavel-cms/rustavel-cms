@@ -62,4 +62,4 @@ Yes, since version 1.3.0.
 
 ## Get help
 
-[Open an issue](../../issues) for a bug or a question about installing. Never put a license key, a password or a `.env` file in an issue.
+[Open an issue](../../issues) for a bug or a question about installing. Report a security problem in private: see [SECURITY.md](SECURITY.md). Never put a license key, a password or a `.env` file in an issue.
