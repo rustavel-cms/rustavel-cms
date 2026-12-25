@@ -1,0 +1,19 @@
+# /etc/systemd/system/myapp.service: the web server of the application.
+[Unit]
+Description=myapp
+# Use mysql.service or postgresql.service for another database.
+After=network.target mariadb.service
+
+[Service]
+User=myapp
+Group=myapp
+# .env and storage/ are read from here.
+WorkingDirectory=/srv/myapp
+ExecStart=/srv/myapp/myapp serve
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

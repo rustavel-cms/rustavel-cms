@@ -1,0 +1,2 @@
+# /etc/cron.d/myapp: runs the scheduled tasks of the application.
+* * * * * myapp cd /srv/myapp && ./myapp schedule:run >/dev/null 2>&1
