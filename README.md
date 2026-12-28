@@ -6,7 +6,7 @@ Rustavel CMS is a self-hosted content management system written in Rust and buil
 
 ![The overview screen of the Rustavel CMS admin](images/overview.webp)
 
-Current release: **1.8.1**. See the [release notes](https://kb.rustavel.dev/en/release-notes.html).
+Current release: **1.9.0**. See the [release notes](https://kb.rustavel.dev/en/release-notes.html).
 
 > **Rustavel CMS is proprietary software.** This repository holds its public notes, deployment files you can use for any Laravel for Rust application, and the issue tracker. It does not hold the source code of the CMS.
 
