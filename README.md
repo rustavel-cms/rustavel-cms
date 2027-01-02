@@ -8,7 +8,7 @@ Read more: [how the CMS is built on Laravel for Rust](https://rustavel.dev/frame
 
 ![The overview screen of the Rustavel CMS admin](images/overview.webp)
 
-Current release: **2.0.0**. See the [release notes](https://kb.rustavel.dev/en/release-notes.html).
+Current release: **2.1.0**. See the [release notes](https://kb.rustavel.dev/en/release-notes.html).
 
 > **Rustavel CMS is proprietary software.** This repository holds its public notes, deployment files you can use for any Laravel for Rust application, and the issue tracker. It does not hold the source code of the CMS.
 
